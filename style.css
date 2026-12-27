@@ -57,7 +57,9 @@ button {
     max-width: 196mm;
     min-height: 283mm;
     margin: auto;
-    padding: 0;
+    padding-left: 25mm;
+        padding-right: 25mm;
+    
     background: white;
 
     display: grid;
@@ -107,7 +109,7 @@ button {
 .heading {
     font-family: "Times New Roman", serif;
     font-size: 12pt;
-    font-weight: bold;
+    
     text-decoration: underline;
     color: #000;
 
@@ -132,7 +134,7 @@ textarea {
     font-family: "Times New Roman", serif;
     font-size: 12pt;
     font-weight: normal;
-    line-height: 1;
+    line-height: 1.2;
 
     color: #000;
     background: transparent;
@@ -156,7 +158,7 @@ textarea {
     font-size: 12pt;
     font-weight: normal;
 
-    color: #b03a48;
+    color: #675B5B;
     padding-bottom: 3mm;
 }
 
@@ -286,19 +288,22 @@ textarea {
     textarea {
         font-family: "Times New Roman", serif;
         font-size: 12pt;
-        line-height: 1;
+        font-weight: normal;
+        line-height: 1.2;
         overflow: hidden;
         color: black;
+
     }
 
     .heading {
         font-family: "Times New Roman", serif;
         font-size: 12pt;
-        font-weight: bold;
+        font-weight: normal;
         text-decoration: underline;
     }
 
     .thank-you {
-        color: #b03a48;
+        color: #675B5B;
+        font-weight: normal;
     }
 }
