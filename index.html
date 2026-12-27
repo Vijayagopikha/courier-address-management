@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courier Address Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="toolbar">
+    <h2>Courier Address Management</h2>
+
+    <button onclick="window.print()">Print / Download PDF</button>
+    <!-- <button onclick="copyFirstSender()">Copy FROM to All</button>
+    <button onclick="saveSender()">Save FROM Address</button>
+    <button onclick="loadSender()">Load FROM Address</button> -->
+    <button class="clear-btn" onclick="clearAll()">Clear All</button>
+
+    
+</div>
+
+<main class="sheet">
+
+    <!-- SLIP 1 -->
+    <section class="slip">
+        <div class="address-column">
+            <div class="heading">FROM</div>
+            
+            <textarea id="from1" rows="9" placeholder="Enter sender address..."></textarea>
+            <div class="thank-you">THANK YOU</div>
+        </div>
+        <div class="address-column">
+            <div class="heading">TO</div>
+            
+            <textarea id="to1" rows="9" placeholder="Paste customer address..."></textarea>
+        </div>
+        <button class="clear-slip" onclick="clearSlip(1)">Clear</button>
+    </section>
+    
+    <!-- SLIP 2 -->
+    <section class="slip">
+        <div class="address-column">
+            <div class="heading">FROM</div>
+            <textarea id="from2" rows="9" placeholder="Enter sender address..."></textarea>
+            <div class="thank-you">THANK YOU</div>
+        </div>
+        <div class="address-column">
+            <div class="heading">TO</div>
+            <textarea id="to2" rows="9" placeholder="Paste customer address..."></textarea>
+        </div>
+        <button class="clear-slip" onclick="clearSlip(2)">Clear</button>
+    </section>
+     
+    <!-- SLIP 3 -->
+    <section class="slip">
+        <div class="address-column">
+            <div class="heading">FROM</div>
+            <textarea id="from3" rows="9" placeholder="Enter sender address..."></textarea>
+            <div class="thank-you">THANK YOU</div>
+        </div>
+        <div class="address-column">
+            <div class="heading">TO</div>
+            <textarea id="to3" rows="9" placeholder="Paste customer address..."></textarea>
+        </div>
+        <button class="clear-slip" onclick="clearSlip(3)">Clear</button>
+    </section>
+
+    <!-- SLIP 4 -->
+    <section class="slip">
+        <div class="address-column">
+            <div class="heading">FROM</div>
+            <textarea id="from4" rows="9" placeholder="Enter sender address..."></textarea>
+            <div class="thank-you">THANK YOU</div>
+        </div>
+        <div class="address-column">
+            <div class="heading">TO</div>
+            <textarea id="to4" rows="9" placeholder="Paste customer address..."></textarea>
+        </div>
+        <button class="clear-slip" onclick="clearSlip(4)">Clear</button>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
